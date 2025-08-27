@@ -1,5 +1,5 @@
 
 
-(https://github.com/user-attachments/files/22010508/CoGiaiPhong.py)
-(https://github.com/user-attachments/files/22010509/CoSaoVang.py)
-(https://github.com/user-attachments/files/22010510/CoDang.py)
+https://github.com/user-attachments/files/22010508/CoGiaiPhong.py
+https://github.com/user-attachments/files/22010509/CoSaoVang.py
+https://github.com/user-attachments/files/22010510/CoDang.py
